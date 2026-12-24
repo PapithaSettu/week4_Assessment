@@ -1,0 +1,10 @@
+
+Classify the following customer support ticket.
+
+Identify its category and priority.
+
+Return JSON containing:
+category and priority.
+
+Ticket categories: Billing, Technical, Account.
+Priorities: High, Medium, Low.

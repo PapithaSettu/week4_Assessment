@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "ticket": "Payment deducted but order not placed",
+        "category": "Billing",
+        "priority": "High"
+    },
+    {
+        "id": 2,
+        "ticket": "Refund not received",
+        "category": "Billing",
+        "priority": "High"
+    },
+    {
+        "id": 3,
+        "ticket": "Wrong amount charged",
+        "category": "Billing",
+        "priority": "High"
+    },
+    {
+        "id": 4,
+        "ticket": "Need invoice copy",
+        "category": "Billing",
+        "priority": "Low"
+    },
+    {
+        "id": 5,
+        "ticket": "Subscription renewal charge issue",
+        "category": "Billing",
+        "priority": "Medium"
+    },
+    {
+        "id": 6,
+        "ticket": "Application is crashing",
+        "category": "Technical",
+        "priority": "High"
+    },
+    {
+        "id": 7,
+        "ticket": "Unable to login due to server error",
+        "category": "Technical",
+        "priority": "High"
+    },
+    {
+        "id": 8,
+        "ticket": "Page loading very slowly",
+        "category": "Technical",
+        "priority": "Medium"
+    },
+    {
+        "id": 9,
+        "ticket": "Download button not working",
+        "category": "Technical",
+        "priority": "Medium"
+    },
+    {
+        "id": 10,
+        "ticket": "How to update application",
+        "category": "Technical",
+        "priority": "Low"
+    },
+    {
+        "id": 11,
+        "ticket": "Forgot account password",
+        "category": "Account",
+        "priority": "Medium"
+    },
+    {
+        "id": 12,
+        "ticket": "Account has been locked",
+        "category": "Account",
+        "priority": "High"
+    },
+    {
+        "id": 13,
+        "ticket": "Change registered email address",
+        "category": "Account",
+        "priority": "Low"
+    },
+    {
+        "id": 14,
+        "ticket": "Unable to update profile details",
+        "category": "Account",
+        "priority": "Medium"
+    },
+    {
+        "id": 15,
+        "ticket": "Request to delete account",
+        "category": "Account",
+        "priority": "Medium"
+    }
+]

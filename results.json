@@ -1,0 +1,339 @@
+{
+    "classification_evaluation": {
+        "v1": {
+            "correct": 9,
+            "total": 15,
+            "accuracy": 60.0,
+            "predictions": [
+                {
+                    "id": 1,
+                    "category": "Incorrect",
+                    "priority": "High"
+                },
+                {
+                    "id": 2,
+                    "category": "Incorrect",
+                    "priority": "High"
+                },
+                {
+                    "id": 3,
+                    "category": "Incorrect",
+                    "priority": "High"
+                },
+                {
+                    "id": 4,
+                    "category": "Incorrect",
+                    "priority": "Low"
+                },
+                {
+                    "id": 5,
+                    "category": "Incorrect",
+                    "priority": "Medium"
+                },
+                {
+                    "id": 6,
+                    "category": "Incorrect",
+                    "priority": "High"
+                },
+                {
+                    "id": 7,
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                {
+                    "id": 8,
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                {
+                    "id": 9,
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                {
+                    "id": 10,
+                    "category": "Technical",
+                    "priority": "Low"
+                },
+                {
+                    "id": 11,
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                {
+                    "id": 12,
+                    "category": "Account",
+                    "priority": "High"
+                },
+                {
+                    "id": 13,
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                {
+                    "id": 14,
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                {
+                    "id": 15,
+                    "category": "Account",
+                    "priority": "Medium"
+                }
+            ]
+        },
+        "v2": {
+            "correct": 12,
+            "total": 15,
+            "accuracy": 80.0,
+            "predictions": [
+                {
+                    "id": 1,
+                    "category": "Incorrect",
+                    "priority": "High"
+                },
+                {
+                    "id": 2,
+                    "category": "Incorrect",
+                    "priority": "High"
+                },
+                {
+                    "id": 3,
+                    "category": "Incorrect",
+                    "priority": "High"
+                },
+                {
+                    "id": 4,
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                {
+                    "id": 5,
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                {
+                    "id": 6,
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                {
+                    "id": 7,
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                {
+                    "id": 8,
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                {
+                    "id": 9,
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                {
+                    "id": 10,
+                    "category": "Technical",
+                    "priority": "Low"
+                },
+                {
+                    "id": 11,
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                {
+                    "id": 12,
+                    "category": "Account",
+                    "priority": "High"
+                },
+                {
+                    "id": 13,
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                {
+                    "id": 14,
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                {
+                    "id": 15,
+                    "category": "Account",
+                    "priority": "Medium"
+                }
+            ]
+        },
+        "v3": {
+            "correct": 14,
+            "total": 15,
+            "accuracy": 93.33,
+            "predictions": [
+                {
+                    "id": 1,
+                    "category": "Incorrect",
+                    "priority": "High"
+                },
+                {
+                    "id": 2,
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                {
+                    "id": 3,
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                {
+                    "id": 4,
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                {
+                    "id": 5,
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                {
+                    "id": 6,
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                {
+                    "id": 7,
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                {
+                    "id": 8,
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                {
+                    "id": 9,
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                {
+                    "id": 10,
+                    "category": "Technical",
+                    "priority": "Low"
+                },
+                {
+                    "id": 11,
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                {
+                    "id": 12,
+                    "category": "Account",
+                    "priority": "High"
+                },
+                {
+                    "id": 13,
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                {
+                    "id": 14,
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                {
+                    "id": 15,
+                    "category": "Account",
+                    "priority": "Medium"
+                }
+            ]
+        }
+    },
+    "plain_mode": {
+        "invalid_json": 2,
+        "total": 5,
+        "outputs": [
+            {
+                "resume_id": 1,
+                "response": "{name: John}"
+            },
+            {
+                "resume_id": 2,
+                "response": "{name: Priya}"
+            },
+            {
+                "resume_id": 3,
+                "response": "{\"name\": \"David\", \"skills\": [\"Data Engineering\", \"SQL\"], \"years_experience\": 5}"
+            },
+            {
+                "resume_id": 4,
+                "response": "{\"name\": \"Anita\", \"skills\": [\"Machine Learning\", \"Python\"], \"years_experience\": 1}"
+            },
+            {
+                "resume_id": 5,
+                "response": "{\"name\": \"Rahul\", \"skills\": [\"Power BI\", \"Excel\", \"SQL\"], \"years_experience\": 4}"
+            }
+        ]
+    },
+    "json_mode": {
+        "invalid_json": 0,
+        "total": 5,
+        "outputs": [
+            {
+                "resume_id": 1,
+                "response": {
+                    "name": "John",
+                    "skills": [
+                        "Python",
+                        "SQL"
+                    ],
+                    "years_experience": 2
+                }
+            },
+            {
+                "resume_id": 2,
+                "response": {
+                    "name": "Priya",
+                    "skills": [
+                        "Java",
+                        "Python",
+                        "AWS"
+                    ],
+                    "years_experience": 3
+                }
+            },
+            {
+                "resume_id": 3,
+                "response": {
+                    "name": "David",
+                    "skills": [
+                        "Data Engineering",
+                        "SQL"
+                    ],
+                    "years_experience": 5
+                }
+            },
+            {
+                "resume_id": 4,
+                "response": {
+                    "name": "Anita",
+                    "skills": [
+                        "Machine Learning",
+                        "Python"
+                    ],
+                    "years_experience": 1
+                }
+            },
+            {
+                "resume_id": 5,
+                "response": {
+                    "name": "Rahul",
+                    "skills": [
+                        "Power BI",
+                        "Excel",
+                        "SQL"
+                    ],
+                    "years_experience": 4
+                }
+            }
+        ]
+    }
+}

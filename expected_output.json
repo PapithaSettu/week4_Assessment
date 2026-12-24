@@ -1,0 +1,64 @@
+[
+    {
+        "id": 1,
+        "paragraph": "John has 2 years of experience in Python and SQL development.",
+        "expected": {
+            "name": "John",
+            "skills": [
+                "Python",
+                "SQL"
+            ],
+            "years_experience": 2
+        }
+    },
+    {
+        "id": 2,
+        "paragraph": "Priya has 3 years of experience in Java, Python and AWS.",
+        "expected": {
+            "name": "Priya",
+            "skills": [
+                "Java",
+                "Python",
+                "AWS"
+            ],
+            "years_experience": 3
+        }
+    },
+    {
+        "id": 3,
+        "paragraph": "David has 5 years of experience in Data Engineering and SQL.",
+        "expected": {
+            "name": "David",
+            "skills": [
+                "Data Engineering",
+                "SQL"
+            ],
+            "years_experience": 5
+        }
+    },
+    {
+        "id": 4,
+        "paragraph": "Anita has 1 year of experience in Machine Learning and Python.",
+        "expected": {
+            "name": "Anita",
+            "skills": [
+                "Machine Learning",
+                "Python"
+            ],
+            "years_experience": 1
+        }
+    },
+    {
+        "id": 5,
+        "paragraph": "Rahul has 4 years of experience in Power BI, Excel and SQL.",
+        "expected": {
+            "name": "Rahul",
+            "skills": [
+                "Power BI",
+                "Excel",
+                "SQL"
+            ],
+            "years_experience": 4
+        }
+    }
+]

@@ -1,0 +1,59 @@
+FIVE RESUME PARAGRAPHS AND EXPECTED JSON
+
+Resume 1
+John has 2 years of experience in Python and SQL development.
+{
+    "name": "John",
+    "skills": [
+        "Python",
+        "SQL"
+    ],
+    "years_experience": 2
+}
+
+Resume 2
+Priya has 3 years of experience in Java, Python and AWS.
+{
+    "name": "Priya",
+    "skills": [
+        "Java",
+        "Python",
+        "AWS"
+    ],
+    "years_experience": 3
+}
+
+Resume 3
+David has 5 years of experience in Data Engineering and SQL.
+{
+    "name": "David",
+    "skills": [
+        "Data Engineering",
+        "SQL"
+    ],
+    "years_experience": 5
+}
+
+Resume 4
+Anita has 1 year of experience in Machine Learning and Python.
+{
+    "name": "Anita",
+    "skills": [
+        "Machine Learning",
+        "Python"
+    ],
+    "years_experience": 1
+}
+
+Resume 5
+Rahul has 4 years of experience in Power BI, Excel and SQL.
+{
+    "name": "Rahul",
+    "skills": [
+        "Power BI",
+        "Excel",
+        "SQL"
+    ],
+    "years_experience": 4
+}
+

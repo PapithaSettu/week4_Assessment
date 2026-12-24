@@ -1,0 +1,77 @@
+GOLDEN SET - 15 CUSTOMER SUPPORT TICKETS
+
+ID: 1
+Ticket: Payment deducted but order not placed
+Category: Billing
+Priority: High
+
+ID: 2
+Ticket: Refund not received
+Category: Billing
+Priority: High
+
+ID: 3
+Ticket: Wrong amount charged
+Category: Billing
+Priority: High
+
+ID: 4
+Ticket: Need invoice copy
+Category: Billing
+Priority: Low
+
+ID: 5
+Ticket: Subscription renewal charge issue
+Category: Billing
+Priority: Medium
+
+ID: 6
+Ticket: Application is crashing
+Category: Technical
+Priority: High
+
+ID: 7
+Ticket: Unable to login due to server error
+Category: Technical
+Priority: High
+
+ID: 8
+Ticket: Page loading very slowly
+Category: Technical
+Priority: Medium
+
+ID: 9
+Ticket: Download button not working
+Category: Technical
+Priority: Medium
+
+ID: 10
+Ticket: How to update application
+Category: Technical
+Priority: Low
+
+ID: 11
+Ticket: Forgot account password
+Category: Account
+Priority: Medium
+
+ID: 12
+Ticket: Account has been locked
+Category: Account
+Priority: High
+
+ID: 13
+Ticket: Change registered email address
+Category: Account
+Priority: Low
+
+ID: 14
+Ticket: Unable to update profile details
+Category: Account
+Priority: Medium
+
+ID: 15
+Ticket: Request to delete account
+Category: Account
+Priority: Medium
+

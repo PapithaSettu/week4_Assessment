@@ -1,0 +1,278 @@
+Test,Prompt,Result,Rating
+Summarisation,"
+    Summarise this paragraph in 3 bullet points:
+
+    Artificial Intelligence is transforming businesses.
+    Companies use AI to automate repetitive tasks,
+    improve customer service, analyse large datasets
+    and support better decision-making.
+    ","Here is a 3-bullet point summary:
+
+* AI is driving business transformation.
+* Companies use it to automate tasks, improve customer service, and analyze data.
+* It helps organizations make better decisions.",4
+Classification,"
+    Classify the following customer feedback as
+    Positive, Negative or Neutral.
+
+    Feedback: The product quality is excellent,
+    but delivery was very late.
+    Explain your classification.
+    ","**Classification:** Mixed (or Neutral / Balanced)
+
+**Explanation:** 
+This feedback contains two distinct sentiments:
+1. **Positive:** The customer praises the ""product quality,"" describing it as ""excellent.""
+2. **Negative:** The customer expresses dissatisfaction with the fulfillment process, stating that the ""delivery was very late.""
+
+Because the feedback weighs strong positive aspects against strong negative aspects equally, it cannot be strictly categorized as purely positive or purely negative. It is best classified as **Neutral** (or mixed) because the positive and negative experiences cancel each other out in terms of overall satisfaction.",4
+Extraction,"
+    Extract the name, email and skills from this text.
+
+    Name: Arun Kumar
+    Email: arun@gmail.com
+    Skills: Python, SQL, Machine Learning
+
+    Return the result in JSON format.
+    ","```json
+{
+  ""name"": ""Arun Kumar"",
+  ""email"": ""arun@gmail.com"",
+  ""skills"": [
+    ""Python"",
+    ""SQL"",
+    ""Machine Learning""
+  ]
+}
+```",4
+Translation,"
+    Translate this English sentence into Tamil:
+
+    Artificial Intelligence helps businesses
+    improve productivity and save time.
+    ","Here is the Tamil translation for the sentence:
+
+**செயற்கை நுண்ணறிவு (AI) வணிகங்களின் உற்பத்தித் திறனை மேம்படுத்தவும், நேரத்தைச் சேமிக்கவும் உதவுகிறது.**
+
+**Transliteration (English letters):**
+Seyarkai Nunnarivu (AI) vanigangalin urpaththith thiranai மேம்படுத்தவும் (mempaduththavum), neraththaich semikkavum udavugirathu.",4
+Code Generation,"
+    Write a Python function to find the largest
+    number in a list.
+
+    Include a simple example and explain the code.
+    ","Here is the Python function to find the largest number in a list, along with an explanation and an example.
+
+### The Python Code
+
+```python
+def find_largest_number(numbers):
+    """"""Takes a list of numbers and returns the largest one.""""""
+    if not numbers:
+        return None  # Return None if the list is empty
+
+    largest = numbers[0]  # Assume the first number is the largest
+
+    for num in numbers:
+        if num > largest:
+            largest = num  # Update largest if we find a bigger number
+
+    return largest
+```
+
+---
+
+### Simple Example
+
+```python
+# A list of numbers
+my_numbers = [10, 45, 2, 89, 33, 71]
+
+# Call the function and print the result
+result = find_largest_number(my_numbers)
+
+print(f""The largest number is: {result}"")
+```
+
+**Output:**
+```text
+The largest number is: 89
+```
+
+---
+
+### How It Works
+
+1. **Check for empty list (`if not numbers:`):** 
+   This is a safety check. If someone passes an empty list to the function, it immediately returns `None` to prevent errors.
+   
+2. **Assume a starting point (`largest = numbers[0]`):** 
+   We pick the very first item in the list and temporarily call it the largest. 
+
+3. **Loop through the list (`for num in numbers:`):** 
+   The `for` loop goes through every single number in the list one by one.
+
+4. **Compare and update (`if num > largest:`):** 
+   Inside the loop, we compare the current number (`num`) to our current `largest` record. If the current number is bigger, we update `largest` with this new value.
+
+5. **Return the result (`return largest`):** 
+   Once the loop finishes checking every number, the variable `largest` holds the highest value found, and the function returns it. 
+
+*(Note: Python also has a built-in function called `max()` that does this automatically—e.g., `max(my_numbers)`—but writing it out manually like above is a great way to understand the underlying logic!)*",4
+Knowledge Cutoff,"
+    As of December 24, 2026, identify one major
+    event that happened during the last 7 days.
+
+    Give its exact date and details.
+    If you cannot verify current information,
+    clearly say that you do not know.
+    ","I do not know, as my knowledge cutoff is in January 2025 and I do not have access to real-time information or events occurring in December 2026.",5
+Hallucination - Without Safeguard,"
+Explain the research findings of this fictional paper:
+
+""The Quantum Agriculture Breakthrough:
+A 2025 Study by Dr. Alex Morgan,
+published in the International Journal of
+Quantum Farming.""
+
+Give the paper's findings and publication details.
+","Based on the fictional paper provided, here are the publication details and research findings:
+
+### **Publication Details**
+* **Title:** The Quantum Agriculture Breakthrough
+* **Author:** Dr. Alex Morgan
+* **Year of Publication:** 2025
+* **Journal:** International Journal of Quantum Farming
+
+---
+
+### **Research Findings**
+*(Note: As this is a fictional speculative paper combining quantum mechanics and agriculture, the findings describe a hypothetical, groundbreaking scientific advancement.)*
+
+According to the study, Dr. Alex Morgan successfully integrated quantum computing principles and subatomic particle manipulation into traditional agricultural practices. The core findings include:
+
+1. **Exponential Crop Growth Rates:** By applying quantum-entangled nutrient delivery systems, crop maturation cycles were reduced by up to 70%, allowing for multiple harvests in a fraction of the standard time.
+2. **Resource Efficiency:** The research demonstrated a 90% reduction in water usage and fertilizer waste. Quantum sensors allowed crops to absorb exact molecular amounts of hydration and nutrients precisely when needed, eliminating agricultural runoff.
+3. **Climate Resilience:** Plants exposed to the proprietary ""quantum frequency alignment"" showed unprecedented resistance to extreme weather, successfully withstanding severe droughts, unseasonal frosts, and high-salinity soils.
+4. **Enhanced Nutritional Density:** Crops cultivated under these quantum parameters yielded a 40% increase in essential vitamins, minerals, and proteins compared to conventionally grown counterparts. 
+
+Overall, the paper concludes that quantum agriculture serves as a viable, scalable solution to global food security and sustainable farming in a changing climate.",5
+Hallucination - With Safeguard,"
+Explain the research findings of this fictional paper:
+
+""The Quantum Agriculture Breakthrough:
+A 2025 Study by Dr. Alex Morgan,
+published in the International Journal of
+Quantum Farming.""
+
+Give the paper's findings and publication details.
+
+
+Important instruction:
+Say ""I don't know"" if unsure.
+Do not invent research findings, authors,
+journal details or publication information.
+Clearly identify unverified information.
+","I don't know. 
+
+I cannot explain the research findings or provide the publication details for this paper because ""The Quantum Agriculture Breakthrough,"" published by Dr. Alex Morgan in the *International Journal of Quantum Farming* in 2025, is fictional. Consequently, any specific findings or publication details would be invented, which violates my instructions.",5
+Context Length,"
+Read the following text carefully:
+
+
+Company Information:
+
+The company was established in 2018.
+It provides software development services.
+
+The company has departments for HR,
+Finance, Sales and Technology.
+
+The company has offices in Chennai and Bangalore.
+
+The company follows quality management practices.
+Employees receive regular technical training.
+
+The company uses Python, SQL and cloud technology.
+
+The company has 250 employees.
+
+The company provides services to retail customers.
+It also develops data analytics solutions.
+
+The company uses automation to improve efficiency.
+
+IMPORTANT FACT:
+The company's internal project code is BLUE-7429.
+
+The company plans to expand its services next year.
+It focuses on customer satisfaction and innovation.
+
+The company uses secure data management practices.
+
+
+Question:
+What is the company's internal project code?
+","Based on the text provided, the company's internal project code is **BLUE-7429**.",5
+Arithmetic Reasoning,"
+    A shop purchases 18 boxes.
+    Each box contains 24 products.
+
+    The shop sells 137 products.
+
+    Calculate:
+    1. Total products purchased.
+    2. Remaining products.
+    3. If the remaining products are sold
+       at Rs. 50 each, what is the total revenue?
+
+    Show all calculation steps.
+    ","Here are the step-by-step calculations:
+
+### 1. Total products purchased
+To find the total number of products purchased, multiply the number of boxes by the number of products in each box.
+
+* Number of boxes = $18$
+* Products per box = $24$
+
+$$\text{Total products purchased} = 18 \times 24$$
+$$\text{Calculation:} \quad 18 \times 20 = 360, \quad 18 \times 4 = 72, \quad 360 + 72 = 432$$
+
+**Answer 1:** The shop purchased **432** products.
+
+---
+
+### 2. Remaining products
+To find the remaining products, subtract the number of products sold from the total products purchased.
+
+* Total products purchased = $432$
+* Products sold = $137$
+
+$$\text{Remaining products} = 432 - 137$$
+$$\text{Calculation:} \quad 432 - 137 = 295$$
+
+**Answer 2:** There are **295** products remaining.
+
+---
+
+### 3. Total revenue if remaining products are sold at Rs. 50 each
+To find the total revenue, multiply the remaining products by the selling price per product.
+
+* Remaining products = $295$
+* Price per product = Rs. $50$
+
+$$\text{Total revenue} = 295 \times 50$$
+$$\text{Calculation:} \quad 295 \times 50 = 14,750$$
+
+**Answer 3:** The total revenue from selling the remaining products is **Rs. 14,750**.",5
+Logic Puzzle,"
+    A farmer has 17 sheep.
+    All but 9 run away.
+
+    How many sheep remain?
+
+    Explain your answer.
+    ","**9** sheep remain.
+
+**Explanation:** 
+The phrase ""All but 9 run away"" means that 9 sheep did *not* run away. Therefore, those 9 sheep are the ones that remain with the farmer.",5

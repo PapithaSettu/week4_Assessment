@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "text": "I was charged twice for my subscription.",
+        "category": "Billing",
+        "priority": "High"
+    },
+    {
+        "id": 2,
+        "text": "Please send my payment invoice.",
+        "category": "Billing",
+        "priority": "Low"
+    },
+    {
+        "id": 3,
+        "text": "My refund has not arrived after 10 days.",
+        "category": "Billing",
+        "priority": "High"
+    },
+    {
+        "id": 4,
+        "text": "I want to update my credit card details.",
+        "category": "Billing",
+        "priority": "Medium"
+    },
+    {
+        "id": 5,
+        "text": "The subscription price is different from the advertised price.",
+        "category": "Billing",
+        "priority": "Medium"
+    },
+    {
+        "id": 6,
+        "text": "The application crashes every time I open it.",
+        "category": "Technical",
+        "priority": "High"
+    },
+    {
+        "id": 7,
+        "text": "The dashboard takes too long to load.",
+        "category": "Technical",
+        "priority": "Medium"
+    },
+    {
+        "id": 8,
+        "text": "I cannot upload my PDF document.",
+        "category": "Technical",
+        "priority": "Medium"
+    },
+    {
+        "id": 9,
+        "text": "The website is completely unavailable for all users.",
+        "category": "Technical",
+        "priority": "High"
+    },
+    {
+        "id": 10,
+        "text": "The dark mode button is not working.",
+        "category": "Technical",
+        "priority": "Low"
+    },
+    {
+        "id": 11,
+        "text": "I forgot my password and cannot log in.",
+        "category": "Account",
+        "priority": "High"
+    },
+    {
+        "id": 12,
+        "text": "Please change the email address on my account.",
+        "category": "Account",
+        "priority": "Medium"
+    },
+    {
+        "id": 13,
+        "text": "I want to delete my user account.",
+        "category": "Account",
+        "priority": "Medium"
+    },
+    {
+        "id": 14,
+        "text": "My account has been locked after multiple login attempts.",
+        "category": "Account",
+        "priority": "High"
+    },
+    {
+        "id": 15,
+        "text": "How can I update my profile picture?",
+        "category": "Account",
+        "priority": "Low"
+    }
+]

@@ -1,0 +1,67 @@
+[
+    {
+        "id": 1,
+        "text": "John Smith is a Python developer with 3 years of experience in Python, SQL and Django.",
+        "expected": {
+            "name": "John Smith",
+            "skills": [
+                "Python",
+                "SQL",
+                "Django"
+            ],
+            "years_experience": 3
+        }
+    },
+    {
+        "id": 2,
+        "text": "Mary Johnson is a data analyst with 5 years of experience using Excel, Power BI and SQL.",
+        "expected": {
+            "name": "Mary Johnson",
+            "skills": [
+                "Excel",
+                "Power BI",
+                "SQL"
+            ],
+            "years_experience": 5
+        }
+    },
+    {
+        "id": 3,
+        "text": "David Lee is a software engineer with 2 years of experience in Java, Spring Boot and Git.",
+        "expected": {
+            "name": "David Lee",
+            "skills": [
+                "Java",
+                "Spring Boot",
+                "Git"
+            ],
+            "years_experience": 2
+        }
+    },
+    {
+        "id": 4,
+        "text": "Sarah Wilson is an ML engineer with 4 years of experience in Python, TensorFlow and Machine Learning.",
+        "expected": {
+            "name": "Sarah Wilson",
+            "skills": [
+                "Python",
+                "TensorFlow",
+                "Machine Learning"
+            ],
+            "years_experience": 4
+        }
+    },
+    {
+        "id": 5,
+        "text": "Robert Brown is a web developer with 1 year of experience in HTML, CSS and JavaScript.",
+        "expected": {
+            "name": "Robert Brown",
+            "skills": [
+                "HTML",
+                "CSS",
+                "JavaScript"
+            ],
+            "years_experience": 1
+        }
+    }
+]
